@@ -1,0 +1,1550 @@
+2026-01-06T12:23:22.332Z info: Mongo Connection options
+2026-01-06T12:23:22.334Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:23:22.360Z info: Connected to MongoDB
+2026-01-06T12:23:22.360Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:23:22.486Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:23:24.957Z info: Mongo Connection options
+2026-01-06T12:23:24.959Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:23:24.978Z info: Connected to MongoDB
+2026-01-06T12:23:24.979Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:23:25.055Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:23:27.479Z info: Mongo Connection options
+2026-01-06T12:23:27.480Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:23:27.500Z info: Connected to MongoDB
+2026-01-06T12:23:27.500Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:23:27.569Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:23:30.178Z info: Mongo Connection options
+2026-01-06T12:23:30.179Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:23:30.200Z info: Connected to MongoDB
+2026-01-06T12:23:30.201Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:23:30.273Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:23:33.275Z info: Mongo Connection options
+2026-01-06T12:23:33.277Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:23:33.296Z info: Connected to MongoDB
+2026-01-06T12:23:33.296Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:23:33.369Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:23:37.135Z info: Mongo Connection options
+2026-01-06T12:23:37.137Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:23:37.155Z info: Connected to MongoDB
+2026-01-06T12:23:37.155Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:23:37.228Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:23:42.672Z info: Mongo Connection options
+2026-01-06T12:23:42.673Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:23:42.694Z info: Connected to MongoDB
+2026-01-06T12:23:42.695Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:23:42.769Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:23:51.415Z info: Mongo Connection options
+2026-01-06T12:23:51.416Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:23:51.436Z info: Connected to MongoDB
+2026-01-06T12:23:51.436Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:23:51.508Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:24:06.463Z info: Mongo Connection options
+2026-01-06T12:24:06.464Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:24:06.485Z info: Connected to MongoDB
+2026-01-06T12:24:06.486Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:24:06.566Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:24:34.338Z info: Mongo Connection options
+2026-01-06T12:24:34.339Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:24:34.359Z info: Connected to MongoDB
+2026-01-06T12:24:34.359Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:24:34.429Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:25:26.887Z info: Mongo Connection options
+2026-01-06T12:25:26.888Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:25:26.908Z info: Connected to MongoDB
+2026-01-06T12:25:26.908Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:25:26.975Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:25:29.674Z info: Mongo Connection options
+2026-01-06T12:25:29.676Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:25:29.693Z info: Connected to MongoDB
+2026-01-06T12:25:29.694Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:25:29.763Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:25:32.124Z info: Mongo Connection options
+2026-01-06T12:25:32.126Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:25:32.144Z info: Connected to MongoDB
+2026-01-06T12:25:32.144Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:25:32.211Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:25:34.863Z info: Mongo Connection options
+2026-01-06T12:25:34.864Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:25:34.884Z info: Connected to MongoDB
+2026-01-06T12:25:34.884Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:25:34.962Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:25:38.010Z info: Mongo Connection options
+2026-01-06T12:25:38.011Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:25:38.030Z info: Connected to MongoDB
+2026-01-06T12:25:38.030Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:25:38.104Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:25:41.855Z info: Mongo Connection options
+2026-01-06T12:25:41.857Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:25:41.875Z info: Connected to MongoDB
+2026-01-06T12:25:41.875Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:25:41.943Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:25:47.461Z info: Mongo Connection options
+2026-01-06T12:25:47.463Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:25:47.484Z info: Connected to MongoDB
+2026-01-06T12:25:47.484Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:25:47.567Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:25:56.347Z info: Mongo Connection options
+2026-01-06T12:25:56.348Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:25:56.366Z info: Connected to MongoDB
+2026-01-06T12:25:56.367Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:25:56.432Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:26:11.430Z info: Mongo Connection options
+2026-01-06T12:26:11.432Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:26:11.451Z info: Connected to MongoDB
+2026-01-06T12:26:11.451Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:26:11.522Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:26:39.454Z info: Mongo Connection options
+2026-01-06T12:26:39.456Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:26:39.478Z info: Connected to MongoDB
+2026-01-06T12:26:39.479Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:26:39.563Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:27:33.023Z info: Mongo Connection options
+2026-01-06T12:27:33.024Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:27:33.042Z info: Connected to MongoDB
+2026-01-06T12:27:33.042Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:27:33.109Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:28:35.390Z info: Mongo Connection options
+2026-01-06T12:28:35.391Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:28:35.410Z info: Connected to MongoDB
+2026-01-06T12:28:35.410Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:28:35.478Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:29:37.767Z info: Mongo Connection options
+2026-01-06T12:29:37.768Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:29:37.786Z info: Connected to MongoDB
+2026-01-06T12:29:37.787Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:29:37.859Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:30:40.092Z info: Mongo Connection options
+2026-01-06T12:30:40.093Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:30:40.112Z info: Connected to MongoDB
+2026-01-06T12:30:40.112Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:30:40.178Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:31:42.537Z info: Mongo Connection options
+2026-01-06T12:31:42.539Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:31:42.557Z info: Connected to MongoDB
+2026-01-06T12:31:42.557Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:31:42.634Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:32:45.097Z info: Mongo Connection options
+2026-01-06T12:32:45.098Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:32:45.118Z info: Connected to MongoDB
+2026-01-06T12:32:45.119Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:32:45.203Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:33:47.500Z info: Mongo Connection options
+2026-01-06T12:33:47.501Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:33:47.520Z info: Connected to MongoDB
+2026-01-06T12:33:47.521Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:33:47.592Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:34:49.856Z info: Mongo Connection options
+2026-01-06T12:34:49.857Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:34:49.875Z info: Connected to MongoDB
+2026-01-06T12:34:49.875Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:34:49.946Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:35:52.234Z info: Mongo Connection options
+2026-01-06T12:35:52.236Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:35:52.257Z info: Connected to MongoDB
+2026-01-06T12:35:52.258Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:35:52.334Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:36:54.610Z info: Mongo Connection options
+2026-01-06T12:36:54.611Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:36:54.630Z info: Connected to MongoDB
+2026-01-06T12:36:54.631Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:36:54.698Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:37:56.956Z info: Mongo Connection options
+2026-01-06T12:37:56.957Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:37:56.975Z info: Connected to MongoDB
+2026-01-06T12:37:56.975Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:37:57.052Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:38:34.028Z info: Mongo Connection options
+2026-01-06T12:38:34.030Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:38:34.047Z info: Connected to MongoDB
+2026-01-06T12:38:34.048Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:38:34.117Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:38:36.517Z info: Mongo Connection options
+2026-01-06T12:38:36.518Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:38:36.536Z info: Connected to MongoDB
+2026-01-06T12:38:36.537Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:38:36.609Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:38:39.005Z info: Mongo Connection options
+2026-01-06T12:38:39.006Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:38:39.024Z info: Connected to MongoDB
+2026-01-06T12:38:39.024Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:38:39.088Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:38:41.705Z info: Mongo Connection options
+2026-01-06T12:38:41.706Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:38:41.726Z info: Connected to MongoDB
+2026-01-06T12:38:41.726Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:38:41.794Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:38:44.750Z info: Mongo Connection options
+2026-01-06T12:38:44.752Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:38:44.771Z info: Connected to MongoDB
+2026-01-06T12:38:44.771Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:38:44.845Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:38:48.660Z info: Mongo Connection options
+2026-01-06T12:38:48.662Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:38:48.681Z info: Connected to MongoDB
+2026-01-06T12:38:48.681Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:38:48.749Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:38:54.085Z info: Mongo Connection options
+2026-01-06T12:38:54.087Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:38:54.104Z info: Connected to MongoDB
+2026-01-06T12:38:54.105Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:38:54.171Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:39:02.804Z info: Mongo Connection options
+2026-01-06T12:39:02.805Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:39:02.823Z info: Connected to MongoDB
+2026-01-06T12:39:02.823Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:39:02.892Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:39:17.832Z info: Mongo Connection options
+2026-01-06T12:39:17.834Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:39:17.852Z info: Connected to MongoDB
+2026-01-06T12:39:17.852Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:39:17.931Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:39:45.850Z info: Mongo Connection options
+2026-01-06T12:39:45.851Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:39:45.869Z info: Connected to MongoDB
+2026-01-06T12:39:45.870Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:39:45.937Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:40:39.462Z info: Mongo Connection options
+2026-01-06T12:40:39.463Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:40:39.482Z info: Connected to MongoDB
+2026-01-06T12:40:39.482Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:40:39.545Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:41:41.817Z info: Mongo Connection options
+2026-01-06T12:41:41.819Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:41:41.837Z info: Connected to MongoDB
+2026-01-06T12:41:41.838Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:41:41.909Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:42:44.127Z info: Mongo Connection options
+2026-01-06T12:42:44.129Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:42:44.145Z info: Connected to MongoDB
+2026-01-06T12:42:44.146Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:42:44.207Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:43:46.908Z info: Mongo Connection options
+2026-01-06T12:43:46.910Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:43:46.927Z info: Connected to MongoDB
+2026-01-06T12:43:46.928Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:43:47.001Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:45:32.034Z info: Mongo Connection options
+2026-01-06T12:45:32.036Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T12:45:32.056Z info: Connected to MongoDB
+2026-01-06T12:45:32.056Z info: [indexSync] Starting index synchronization check...
+2026-01-06T12:45:32.129Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T12:45:32.135Z info: Custom config file loaded:
+2026-01-06T12:45:32.135Z info: {
+  "version": "1.3.1",
+  "cache": true,
+  "endpoints": {
+    "custom": [
+      {
+        "name": "Ollama",
+        "apiKey": "ollama",
+        "baseU... [truncated]
+2026-01-06T12:45:32.135Z debug: Custom config:
+{
+  version: "1.3.1",
+  cache: true,
+    // 1 custom(s)
+    endpoints.custom: [{"name":"Ollama","apiKey":"ollama","baseURL":"http://host.docker.internal:11434/v1/","models":{"defa... [truncated]],
+    0.name: "Ollama",
+    0.apiKey: "ollama",
+    0.baseURL: "http://host.docker.internal:11434/v1/",
+    // 2 default(s)
+    models.default: ["tinydolphin:latest","gemma:8b"],
+    default.0: "tinydolphin:latest",
+    default.1: "gemma:8b",
+    models.fetch: true,
+    0.titleConvo: true,
+    0.titleModel: "current_model",
+    0.summarize: false,
+    0.summaryModel: "current_model",
+    0.forcePrompt: false,
+    0.modelDisplayLabel: "Ollama",
+    clickhouse-playground.type: "sse",
+    clickhouse-playground.url: "http://mcp-clickhouse:8000/sse",
+}
+2026-01-06T12:45:32.145Z debug: Turnstile is DISABLED (no siteKey provided).
+2026-01-06T12:45:32.146Z warn: Default value for CREDS_KEY is being used.
+2026-01-06T12:45:32.146Z warn: Default value for CREDS_IV is being used.
+2026-01-06T12:45:32.147Z warn: Default value for JWT_SECRET is being used.
+2026-01-06T12:45:32.147Z warn: Default value for JWT_REFRESH_SECRET is being used.
+2026-01-06T12:45:32.147Z info: Please replace any default secret values.
+2026-01-06T12:45:32.147Z info: ​
+
+    For your convenience, use this tool to generate your own secret values:
+    https://www.librechat.ai/toolkit/creds_generator
+
+    ​
+2026-01-06T12:45:32.223Z info: RAG API is running and reachable at http://rag_api:8000.
+2026-01-06T12:45:32.226Z debug: Role 'USER': Preserving existing permissions for 'PROMPTS'
+2026-01-06T12:45:32.227Z debug: Role 'USER': Preserving existing permissions for 'BOOKMARKS'
+2026-01-06T12:45:32.227Z debug: Role 'USER': Preserving existing permissions for 'MEMORIES'
+2026-01-06T12:45:32.227Z debug: Role 'USER': Preserving existing permissions for 'MULTI_CONVO'
+2026-01-06T12:45:32.227Z debug: Role 'USER': Preserving existing permissions for 'AGENTS'
+2026-01-06T12:45:32.227Z debug: Role 'USER': Preserving existing permissions for 'TEMPORARY_CHAT'
+2026-01-06T12:45:32.227Z debug: Role 'USER': Preserving existing permissions for 'RUN_CODE'
+2026-01-06T12:45:32.227Z debug: Role 'USER': Preserving existing permissions for 'WEB_SEARCH'
+2026-01-06T12:45:32.227Z debug: Role 'USER': Preserving existing permissions for 'PEOPLE_PICKER'
+2026-01-06T12:45:32.227Z debug: Role 'USER': Preserving existing permissions for 'MARKETPLACE'
+2026-01-06T12:45:32.227Z debug: Role 'USER': Preserving existing permissions for 'FILE_SEARCH'
+2026-01-06T12:45:32.227Z debug: Role 'USER': Preserving existing permissions for 'FILE_CITATIONS'
+2026-01-06T12:45:32.227Z debug: Role 'USER': Preserving existing permissions for 'MCP_SERVERS'
+2026-01-06T12:45:32.229Z debug: Role 'ADMIN': Preserving existing permissions for 'PROMPTS'
+2026-01-06T12:45:32.229Z debug: Role 'ADMIN': Preserving existing permissions for 'BOOKMARKS'
+2026-01-06T12:45:32.229Z debug: Role 'ADMIN': Preserving existing permissions for 'MEMORIES'
+2026-01-06T12:45:32.229Z debug: Role 'ADMIN': Preserving existing permissions for 'MULTI_CONVO'
+2026-01-06T12:45:32.229Z debug: Role 'ADMIN': Preserving existing permissions for 'AGENTS'
+2026-01-06T12:45:32.229Z debug: Role 'ADMIN': Preserving existing permissions for 'TEMPORARY_CHAT'
+2026-01-06T12:45:32.229Z debug: Role 'ADMIN': Preserving existing permissions for 'RUN_CODE'
+2026-01-06T12:45:32.229Z debug: Role 'ADMIN': Preserving existing permissions for 'WEB_SEARCH'
+2026-01-06T12:45:32.229Z debug: Role 'ADMIN': Preserving existing permissions for 'PEOPLE_PICKER'
+2026-01-06T12:45:32.229Z debug: Role 'ADMIN': Preserving existing permissions for 'MARKETPLACE'
+2026-01-06T12:45:32.229Z debug: Role 'ADMIN': Preserving existing permissions for 'FILE_SEARCH'
+2026-01-06T12:45:32.229Z debug: Role 'ADMIN': Preserving existing permissions for 'FILE_CITATIONS'
+2026-01-06T12:45:32.229Z debug: Role 'ADMIN': Preserving existing permissions for 'MCP_SERVERS'
+2026-01-06T12:45:32.236Z info: Server listening on all interfaces at port 3080. Use http://localhost:3080 to access it
+2026-01-06T12:45:32.237Z info: [MCPServersRegistry] Creating new instance
+2026-01-06T12:45:32.261Z info: [MCP][clickhouse-playground] Creating SSE transport: http://mcp-clickhouse:8000/sse
+2026-01-06T12:45:32.275Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{},"clientInfo":{"name"... [truncated]
+2026-01-06T12:45:32.284Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2025-06-18","capabilities":{"experimental":{},"p... [truncated]
+2026-01-06T12:45:32.286Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"notifications/initialized","jsonrpc":"2.0"}
+2026-01-06T12:45:32.291Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"ping","jsonrpc":"2.0","id":1}
+2026-01-06T12:45:32.296Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":1,"result":{}}
+2026-01-06T12:45:32.297Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"tools/list","jsonrpc":"2.0","id":2}
+2026-01-06T12:45:32.297Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"tools/list","jsonrpc":"2.0","id":3}
+2026-01-06T12:45:32.305Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":3,"result":{"tools":[{"name":"list_databases","description":"List available Cli... [truncated]
+2026-01-06T12:45:32.306Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":2,"result":{"tools":[{"name":"list_databases","description":"List available Cli... [truncated]
+2026-01-06T12:45:32.310Z info: [MCP][clickhouse-playground] SSE transport closed
+2026-01-06T12:45:32.311Z info: [MCP][clickhouse-playground] -------------------------------------------------┐
+2026-01-06T12:45:32.311Z info: [MCP][clickhouse-playground] URL: http://mcp-clickhouse:8000/sse
+2026-01-06T12:45:32.311Z info: [MCP][clickhouse-playground] OAuth Required: false
+2026-01-06T12:45:32.311Z info: [MCP][clickhouse-playground] Capabilities: {"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools... [truncated]
+2026-01-06T12:45:32.311Z info: [MCP][clickhouse-playground] Tools: list_databases, list_tables, run_select_query
+2026-01-06T12:45:32.311Z info: [MCP][clickhouse-playground] Server Instructions: undefined
+2026-01-06T12:45:32.311Z info: [MCP][clickhouse-playground] Initialized in: 73ms
+2026-01-06T12:45:32.312Z info: [MCP][clickhouse-playground] -------------------------------------------------┘
+2026-01-06T12:45:32.312Z debug: [ServerConfigsDB.getAll] fetching all publicly shared mcp servers
+2026-01-06T12:45:32.314Z debug: [MEILI_SYNC:meili-index-sync] Creating initial flow state
+2026-01-06T12:45:32.321Z debug: Merged 3 app-level tools
+2026-01-06T12:45:32.321Z info: [MCP] Initialized with 1 configured server and 3 tools.
+2026-01-06T12:45:32.322Z info: OAuth reconnect manager initialized successfully.
+2026-01-06T12:45:32.323Z debug: Checking if agent permissions migration is needed
+2026-01-06T12:45:32.323Z debug: Ensuring required collections exist for permission system
+2026-01-06T12:45:32.341Z info: [indexSync] Messages are fully synced: 0/0
+2026-01-06T12:45:32.343Z info: Created collection: aclentries
+2026-01-06T12:45:32.344Z info: [indexSync] Conversations are fully synced: 0/0
+2026-01-06T12:45:32.345Z debug: [MEILI_SYNC:meili-index-sync] Flow deleted
+2026-01-06T12:45:32.345Z debug: [indexSync] Flow state cleaned up
+2026-01-06T12:45:32.345Z warn: [FlowStateManager] Cannot complete flow - flow state not found
+2026-01-06T12:45:32.345Z debug: [indexSync] No sync was needed
+2026-01-06T12:45:32.356Z info: Created collection: groups
+2026-01-06T12:45:32.358Z debug: Collection already exists: accessroles
+2026-01-06T12:45:32.368Z info: Created collection: agents
+2026-01-06T12:45:32.378Z info: Created collection: promptgroups
+2026-01-06T12:45:32.389Z info: Created collection: projects
+2026-01-06T12:45:32.389Z debug: All required collections have been checked/created
+2026-01-06T12:45:32.397Z debug: Agent migration check completed
+{
+  totalToMigrate: 0,
+  globalEditAccess: 0,
+  globalViewAccess: 0,
+  privateAgents: 0,
+}
+2026-01-06T12:45:32.397Z debug: Checking if prompt permissions migration is needed
+2026-01-06T12:45:32.397Z debug: Ensuring required collections exist for permission system
+2026-01-06T12:45:32.398Z debug: Collection already exists: aclentries
+2026-01-06T12:45:32.398Z debug: Collection already exists: groups
+2026-01-06T12:45:32.399Z debug: Collection already exists: accessroles
+2026-01-06T12:45:32.400Z debug: Collection already exists: agents
+2026-01-06T12:45:32.401Z debug: Collection already exists: promptgroups
+2026-01-06T12:45:32.401Z debug: Collection already exists: projects
+2026-01-06T12:45:32.401Z debug: All required collections have been checked/created
+2026-01-06T12:45:32.406Z debug: Prompt migration check completed
+{
+  totalToMigrate: 0,
+  globalViewAccess: 0,
+  privateGroups: 0,
+}
+2026-01-06T12:45:32.406Z info: [StreamServices] Created in-memory stream services
+2026-01-06T12:45:32.407Z info: [GenerationJobManager] Configured with in-memory stores
+2026-01-06T12:45:32.407Z debug: [InMemoryJobStore] Initialized with cleanup interval
+2026-01-06T12:45:32.407Z debug: [GenerationJobManager] Initialized
+2026-01-06T12:45:53.959Z error: Passport Local Strategy - User Not Found
+2026-01-06T12:45:53.959Z error: [Login] [Login failed] [Username: abhinav.me1611@gmail.com] [Request-IP: 172.18.0.1]
+2026-01-06T12:45:53.960Z debug: [requireLocalAuth] Error: No user
+2026-01-06T12:46:21.743Z info: [Login] [Login successful] [Username: abhinav.me1611@gmail.com] [Request-IP: 172.18.0.1]
+2026-01-06T12:46:21.905Z debug: [ServerConfigsDB.getAll] fetching mcp servers directly shared with the user with ID: 695d04142b2f610bed32c702
+2026-01-06T12:46:21.964Z info: [MCP][clickhouse-playground] Creating SSE transport: http://mcp-clickhouse:8000/sse
+2026-01-06T12:46:21.996Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{},"clientInfo":{"name"... [truncated]
+2026-01-06T12:46:22.001Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2025-06-18","capabilities":{"experimental":{},"p... [truncated]
+2026-01-06T12:46:22.002Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"notifications/initialized","jsonrpc":"2.0"}
+2026-01-06T12:46:22.005Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"ping","jsonrpc":"2.0","id":1}
+2026-01-06T12:46:22.008Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":1,"result":{}}
+2026-01-06T12:46:22.009Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"tools/list","jsonrpc":"2.0","id":2}
+2026-01-06T12:46:22.012Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":2,"result":{"tools":[{"name":"list_databases","description":"List available Cli... [truncated]
+2026-01-06T12:46:22.014Z debug: Cached 3 MCP server tools for clickhouse-playground (user: 695d04142b2f610bed32c702)
+2026-01-06T12:46:22.925Z error: Failed to fetch models from openAI API The server responded with status 401: Request failed with status code 401
+2026-01-06T12:46:22.926Z error: Failed to fetch models from openAI API The server responded with status 401: Request failed with status code 401
+2026-01-06T12:46:22.954Z error: Failed to fetch models from openAI API The server responded with status 401: Request failed with status code 401
+2026-01-06T12:46:29.944Z debug: [concurrency] User 695d04142b2f610bed32c702 incremented pending requests: 1/2
+2026-01-06T12:46:29.944Z debug: [InMemoryJobStore] Created job: 9ae688db-b145-484f-8fc8-ef87a806046a
+2026-01-06T12:46:29.944Z debug: [GenerationJobManager] Created job: 9ae688db-b145-484f-8fc8-ef87a806046a
+2026-01-06T12:46:29.950Z error: [ResumableAgentController] Initialization error: {"type":"no_user_key"}
+2026-01-06T12:46:29.952Z error: ErrorController => error Unhandled error. ('{"type":"no_user_key"}')
+2026-01-06T12:46:29.952Z error: ErrorController => processing error Cannot set headers after they are sent to the client
+2026-01-06T12:46:29.972Z debug: [AgentStream] Client subscribed to 9ae688db-b145-484f-8fc8-ef87a806046a, resume: false
+2026-01-06T12:46:29.973Z debug: [InMemoryEventTransport] subscribe 9ae688db-b145-484f-8fc8-ef87a806046a: listeners=1
+2026-01-06T12:46:29.973Z debug: [InMemoryEventTransport] isFirstSubscriber 9ae688db-b145-484f-8fc8-ef87a806046a: count=1
+2026-01-06T12:46:29.973Z debug: [GenerationJobManager] First subscriber ready, resolving promise for 9ae688db-b145-484f-8fc8-ef87a806046a
+2026-01-06T12:46:34.272Z debug: [AgentStream] Client disconnected from 9ae688db-b145-484f-8fc8-ef87a806046a
+2026-01-06T12:46:40.022Z debug: [concurrency] User 695d04142b2f610bed32c702 incremented pending requests: 2/2
+2026-01-06T12:46:40.022Z debug: [InMemoryJobStore] Created job: 7def5907-d2fc-4685-9455-a5c0469f067a
+2026-01-06T12:46:40.023Z debug: [GenerationJobManager] Created job: 7def5907-d2fc-4685-9455-a5c0469f067a
+2026-01-06T12:46:40.025Z debug: [processAddedConvo] Called with addedConvo:
+{
+  hasAddedConvo: false,
+  addedConvoEndpoint: undefined,
+  addedConvoModel: undefined,
+  addedConvoAgentId: undefined,
+}
+2026-01-06T12:46:40.036Z debug: [BaseClient] Loading history:
+{
+  conversationId: "7def5907-d2fc-4685-9455-a5c0469f067a",
+  parentMessageId: "00000000-0000-0000-0000-000000000000",
+}
+2026-01-06T12:46:40.160Z debug: [BaseClient] Context Count (1/2)
+{
+  remainingContextTokens: 36856,
+  maxContextTokens: 36864,
+}
+2026-01-06T12:46:40.160Z debug: [BaseClient] Context Count (2/2)
+{
+  remainingContextTokens: 36856,
+  maxContextTokens: 36864,
+}
+2026-01-06T12:46:40.160Z debug: [BaseClient] tokenCountMap:
+{
+  058992ae-679a-44a1-abaf-b07a1df7acff: 5,
+}
+2026-01-06T12:46:40.160Z debug: [BaseClient]
+{
+  promptTokens: 8,
+  remainingContextTokens: 36856,
+  payloadSize: 1,
+  maxContextTokens: 36864,
+}
+2026-01-06T12:46:40.161Z debug: [BaseClient] tokenCountMap
+{
+  058992ae-679a-44a1-abaf-b07a1df7acff: 5,
+}
+2026-01-06T12:46:40.161Z debug: [BaseClient] userMessage
+{
+  messageId: "058992ae-679a-44a1-abaf-b07a1df7acff",
+  parentMessageId: "00000000-0000-0000-0000-000000000000",
+  conversationId: "7def5907-d2fc-4685-9455-a5c0469f067a",
+  sender: "User",
+  text: "hi",
+  isCreatedByUser: true,
+  tokenCount: 5,
+}
+2026-01-06T12:46:40.226Z debug: [AgentStream] Client subscribed to 7def5907-d2fc-4685-9455-a5c0469f067a, resume: false
+2026-01-06T12:46:40.226Z debug: [InMemoryEventTransport] subscribe 7def5907-d2fc-4685-9455-a5c0469f067a: listeners=1
+2026-01-06T12:46:40.226Z debug: [InMemoryEventTransport] isFirstSubscriber 7def5907-d2fc-4685-9455-a5c0469f067a: count=1
+2026-01-06T12:46:40.226Z debug: [GenerationJobManager] Replaying 1 buffered events for 7def5907-d2fc-4685-9455-a5c0469f067a
+2026-01-06T12:46:40.226Z debug: [GenerationJobManager] First subscriber ready, resolving promise for 7def5907-d2fc-4685-9455-a5c0469f067a
+2026-01-06T12:46:40.227Z debug: [saveConvo] api/app/clients/BaseClient.js - saveMessageToDatabase #saveConvo
+2026-01-06T12:46:40.237Z debug: [ServerConfigsDB.getAll] fetching mcp servers directly shared with the user with ID: 695d04142b2f610bed32c702
+2026-01-06T12:46:50.914Z debug: [spendTokens] conversationId: 7def5907-d2fc-4685-9455-a5c0469f067a | Context: message | Token usage:
+{
+  promptTokens: 8,
+  completionTokens: 14,
+}
+2026-01-06T12:46:50.940Z debug: [spendTokens] No transactions incurred against balance
+2026-01-06T12:46:50.947Z debug: [saveConvo] api/app/clients/BaseClient.js - saveMessageToDatabase #saveConvo
+2026-01-06T12:46:50.959Z debug: [InMemoryJobStore] Deleted job: 7def5907-d2fc-4685-9455-a5c0469f067a
+2026-01-06T12:46:50.959Z debug: [GenerationJobManager] Job completed: 7def5907-d2fc-4685-9455-a5c0469f067a
+2026-01-06T12:46:50.960Z debug: [concurrency] User 695d04142b2f610bed32c702 decremented pending requests: 1
+2026-01-06T12:46:50.960Z debug: [AgentStream] Client disconnected from 7def5907-d2fc-4685-9455-a5c0469f067a
+2026-01-06T12:47:09.194Z debug: [concurrency] User 695d04142b2f610bed32c702 incremented pending requests: 2/2
+2026-01-06T12:47:09.195Z debug: [InMemoryJobStore] Created job: 7def5907-d2fc-4685-9455-a5c0469f067a
+2026-01-06T12:47:09.195Z debug: [GenerationJobManager] Created job: 7def5907-d2fc-4685-9455-a5c0469f067a
+2026-01-06T12:47:09.214Z debug: [processAddedConvo] Called with addedConvo:
+{
+  hasAddedConvo: false,
+  addedConvoEndpoint: undefined,
+  addedConvoModel: undefined,
+  addedConvoAgentId: undefined,
+}
+2026-01-06T12:47:09.218Z debug: [BaseClient] Loading history:
+{
+  conversationId: "7def5907-d2fc-4685-9455-a5c0469f067a",
+  parentMessageId: "97d440c2-bd40-40fa-a001-f69651227704",
+}
+2026-01-06T12:47:09.229Z debug: [ServerConfigsDB.getAll] fetching all publicly shared mcp servers
+2026-01-06T12:47:09.239Z debug: [BaseClient] Context Count (1/2)
+{
+  remainingContextTokens: 36833,
+  maxContextTokens: 36864,
+}
+2026-01-06T12:47:09.239Z debug: [BaseClient] Context Count (2/2)
+{
+  remainingContextTokens: 36833,
+  maxContextTokens: 36864,
+}
+2026-01-06T12:47:09.239Z debug: [BaseClient] tokenCountMap:
+{
+  058992ae-679a-44a1-abaf-b07a1df7acff: 5,
+  97d440c2-bd40-40fa-a001-f69651227704: 14,
+  12afffe8-634b-4637-b680-bf2ccac90a4f: 9,
+}
+2026-01-06T12:47:09.239Z debug: [BaseClient]
+{
+  promptTokens: 31,
+  remainingContextTokens: 36833,
+  payloadSize: 3,
+  maxContextTokens: 36864,
+}
+2026-01-06T12:47:09.240Z debug: [BaseClient] tokenCountMap
+{
+  058992ae-679a-44a1-abaf-b07a1df7acff: 5,
+  97d440c2-bd40-40fa-a001-f69651227704: 14,
+  12afffe8-634b-4637-b680-bf2ccac90a4f: 9,
+}
+2026-01-06T12:47:09.240Z debug: [BaseClient] userMessage
+{
+  messageId: "12afffe8-634b-4637-b680-bf2ccac90a4f",
+  parentMessageId: "97d440c2-bd40-40fa-a001-f69651227704",
+  conversationId: "7def5907-d2fc-4685-9455-a5c0469f067a",
+  sender: "User",
+  text: "what databases do i have",
+  isCreatedByUser: true,
+  tokenCount: 9,
+}
+2026-01-06T12:47:09.275Z debug: [saveConvo] api/app/clients/BaseClient.js - saveMessageToDatabase #saveConvo
+2026-01-06T12:47:09.282Z debug: [AgentStream] Client subscribed to 7def5907-d2fc-4685-9455-a5c0469f067a, resume: false
+2026-01-06T12:47:09.282Z debug: [InMemoryEventTransport] subscribe 7def5907-d2fc-4685-9455-a5c0469f067a: listeners=1
+2026-01-06T12:47:09.282Z debug: [InMemoryEventTransport] isFirstSubscriber 7def5907-d2fc-4685-9455-a5c0469f067a: count=1
+2026-01-06T12:47:09.284Z debug: [GenerationJobManager] Replaying 1 buffered events for 7def5907-d2fc-4685-9455-a5c0469f067a
+2026-01-06T12:47:09.284Z debug: [GenerationJobManager] First subscriber ready, resolving promise for 7def5907-d2fc-4685-9455-a5c0469f067a
+2026-01-06T12:47:09.301Z debug: [ServerConfigsDB.getAll] fetching mcp servers directly shared with the user with ID: 695d04142b2f610bed32c702
+2026-01-06T12:47:25.604Z debug: [spendTokens] conversationId: 7def5907-d2fc-4685-9455-a5c0469f067a | Context: title | Token usage:
+{
+  promptTokens: 55,
+  completionTokens: 426,
+}
+2026-01-06T12:47:25.606Z debug: [saveConvo] api/server/services/Endpoints/agents/title.js
+2026-01-06T12:47:25.613Z debug: [spendTokens] No transactions incurred against balance
+2026-01-06T12:47:25.622Z debug: [disposeClient] Client disposed
+2026-01-06T12:47:39.235Z debug: [MCP][User: 695d04142b2f610bed32c702] Updated last activity timestamp: 2026-01-06T12:47:39.235Z
+2026-01-06T12:47:39.235Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"ping","jsonrpc":"2.0","id":3}
+2026-01-06T12:47:39.243Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":3,"result":{}}
+2026-01-06T12:47:39.244Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"tools/call","params":{"name":"list_databases","arguments":{}},"jsonrpc":"2.0","id":4}
+2026-01-06T12:48:21.871Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":4,"result":{"content":[{"type":"text","text":"Error calling tool 'list_database... [truncated]
+2026-01-06T12:48:21.873Z debug: [MCP][User: 695d04142b2f610bed32c702] Updated last activity timestamp: 2026-01-06T12:48:21.872Z
+2026-01-06T12:48:50.981Z debug: [spendTokens] conversationId: 7def5907-d2fc-4685-9455-a5c0469f067a | Context: message | Token usage:
+{
+  promptTokens: 31,
+  completionTokens: 153,
+}
+2026-01-06T12:48:50.993Z debug: [spendTokens] No transactions incurred against balance
+2026-01-06T12:48:51.000Z debug: [saveConvo] api/app/clients/BaseClient.js - saveMessageToDatabase #saveConvo
+2026-01-06T12:48:51.026Z debug: [InMemoryJobStore] Deleted job: 7def5907-d2fc-4685-9455-a5c0469f067a
+2026-01-06T12:48:51.026Z debug: [GenerationJobManager] Job completed: 7def5907-d2fc-4685-9455-a5c0469f067a
+2026-01-06T12:48:51.026Z debug: [concurrency] User 695d04142b2f610bed32c702 pending requests cleared (was 0)
+2026-01-06T12:48:51.027Z debug: [AgentStream] Client disconnected from 7def5907-d2fc-4685-9455-a5c0469f067a
+2026-01-06T12:48:51.035Z debug: [disposeClient] Client disposed
+2026-01-06T15:54:44.299Z info: Mongo Connection options
+2026-01-06T15:54:44.302Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T15:54:44.336Z info: Connected to MongoDB
+2026-01-06T15:54:44.337Z info: [indexSync] Starting index synchronization check...
+2026-01-06T15:54:44.467Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T15:54:44.476Z info: Custom config file loaded:
+2026-01-06T15:54:44.476Z info: {
+  "version": "1.3.1",
+  "cache": true,
+  "endpoints": {
+    "custom": [
+      {
+        "name": "Ollama",
+        "apiKey": "ollama",
+        "baseU... [truncated]
+2026-01-06T15:54:44.476Z debug: Custom config:
+{
+  version: "1.3.1",
+  cache: true,
+    // 1 custom(s)
+    endpoints.custom: [{"name":"Ollama","apiKey":"ollama","baseURL":"http://host.docker.internal:11434/v1/","models":{"defa... [truncated]],
+    0.name: "Ollama",
+    0.apiKey: "ollama",
+    0.baseURL: "http://host.docker.internal:11434/v1/",
+    // 2 default(s)
+    models.default: ["tinydolphin:latest","gemma:8b"],
+    default.0: "tinydolphin:latest",
+    default.1: "gemma:8b",
+    models.fetch: true,
+    0.titleConvo: true,
+    0.titleModel: "current_model",
+    0.summarize: false,
+    0.summaryModel: "current_model",
+    0.forcePrompt: false,
+    0.modelDisplayLabel: "Ollama",
+    clickhouse-playground.type: "sse",
+    clickhouse-playground.url: "http://mcp-clickhouse:8000/sse",
+}
+2026-01-06T15:54:44.491Z debug: Turnstile is DISABLED (no siteKey provided).
+2026-01-06T15:54:44.494Z warn: Default value for CREDS_KEY is being used.
+2026-01-06T15:54:44.494Z warn: Default value for CREDS_IV is being used.
+2026-01-06T15:54:44.494Z warn: Default value for JWT_SECRET is being used.
+2026-01-06T15:54:44.495Z warn: Default value for JWT_REFRESH_SECRET is being used.
+2026-01-06T15:54:44.495Z info: Please replace any default secret values.
+2026-01-06T15:54:44.495Z info: ​
+
+    For your convenience, use this tool to generate your own secret values:
+    https://www.librechat.ai/toolkit/creds_generator
+
+    ​
+2026-01-06T15:54:44.591Z debug: [MEILI_SYNC:meili-index-sync] Creating initial flow state
+2026-01-06T15:54:44.598Z info: RAG API is running and reachable at http://rag_api:8000.
+2026-01-06T15:54:44.605Z debug: Role 'USER': Preserving existing permissions for 'PROMPTS'
+2026-01-06T15:54:44.606Z debug: Role 'USER': Preserving existing permissions for 'BOOKMARKS'
+2026-01-06T15:54:44.606Z debug: Role 'USER': Preserving existing permissions for 'MEMORIES'
+2026-01-06T15:54:44.606Z debug: Role 'USER': Preserving existing permissions for 'MULTI_CONVO'
+2026-01-06T15:54:44.606Z debug: Role 'USER': Preserving existing permissions for 'AGENTS'
+2026-01-06T15:54:44.606Z debug: Role 'USER': Preserving existing permissions for 'TEMPORARY_CHAT'
+2026-01-06T15:54:44.606Z debug: Role 'USER': Preserving existing permissions for 'RUN_CODE'
+2026-01-06T15:54:44.606Z debug: Role 'USER': Preserving existing permissions for 'WEB_SEARCH'
+2026-01-06T15:54:44.606Z debug: Role 'USER': Preserving existing permissions for 'PEOPLE_PICKER'
+2026-01-06T15:54:44.607Z debug: Role 'USER': Preserving existing permissions for 'MARKETPLACE'
+2026-01-06T15:54:44.607Z debug: Role 'USER': Preserving existing permissions for 'FILE_SEARCH'
+2026-01-06T15:54:44.607Z debug: Role 'USER': Preserving existing permissions for 'FILE_CITATIONS'
+2026-01-06T15:54:44.607Z debug: Role 'USER': Preserving existing permissions for 'MCP_SERVERS'
+2026-01-06T15:54:44.611Z debug: Role 'ADMIN': Preserving existing permissions for 'PROMPTS'
+2026-01-06T15:54:44.612Z debug: Role 'ADMIN': Preserving existing permissions for 'BOOKMARKS'
+2026-01-06T15:54:44.612Z debug: Role 'ADMIN': Preserving existing permissions for 'MEMORIES'
+2026-01-06T15:54:44.612Z debug: Role 'ADMIN': Preserving existing permissions for 'MULTI_CONVO'
+2026-01-06T15:54:44.612Z debug: Role 'ADMIN': Preserving existing permissions for 'AGENTS'
+2026-01-06T15:54:44.612Z debug: Role 'ADMIN': Preserving existing permissions for 'TEMPORARY_CHAT'
+2026-01-06T15:54:44.612Z debug: Role 'ADMIN': Preserving existing permissions for 'RUN_CODE'
+2026-01-06T15:54:44.612Z debug: Role 'ADMIN': Preserving existing permissions for 'WEB_SEARCH'
+2026-01-06T15:54:44.612Z debug: Role 'ADMIN': Preserving existing permissions for 'PEOPLE_PICKER'
+2026-01-06T15:54:44.612Z debug: Role 'ADMIN': Preserving existing permissions for 'MARKETPLACE'
+2026-01-06T15:54:44.612Z debug: Role 'ADMIN': Preserving existing permissions for 'FILE_SEARCH'
+2026-01-06T15:54:44.612Z debug: Role 'ADMIN': Preserving existing permissions for 'FILE_CITATIONS'
+2026-01-06T15:54:44.612Z debug: Role 'ADMIN': Preserving existing permissions for 'MCP_SERVERS'
+2026-01-06T15:54:44.634Z info: Server listening on all interfaces at port 3080. Use http://localhost:3080 to access it
+2026-01-06T15:54:44.635Z info: [MCPServersRegistry] Creating new instance
+2026-01-06T15:54:44.670Z info: [indexSync] Messages are fully synced: 4/4
+2026-01-06T15:54:44.682Z info: [MCP][clickhouse-playground] Creating SSE transport: http://mcp-clickhouse:8000/sse
+2026-01-06T15:54:44.703Z info: [indexSync] Conversations are fully synced: 1/1
+2026-01-06T15:54:44.704Z debug: [MEILI_SYNC:meili-index-sync] Flow deleted
+2026-01-06T15:54:44.704Z debug: [indexSync] Flow state cleaned up
+2026-01-06T15:54:44.705Z warn: [FlowStateManager] Cannot complete flow - flow state not found
+2026-01-06T15:54:44.705Z debug: [indexSync] No sync was needed
+2026-01-06T15:54:44.714Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{},"clientInfo":{"name"... [truncated]
+2026-01-06T15:54:44.727Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2025-06-18","capabilities":{"experimental":{},"p... [truncated]
+2026-01-06T15:54:44.734Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"notifications/initialized","jsonrpc":"2.0"}
+2026-01-06T15:54:44.740Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"ping","jsonrpc":"2.0","id":1}
+2026-01-06T15:54:44.746Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":1,"result":{}}
+2026-01-06T15:54:44.747Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"tools/list","jsonrpc":"2.0","id":2}
+2026-01-06T15:54:44.747Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"tools/list","jsonrpc":"2.0","id":3}
+2026-01-06T15:54:44.759Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":3,"result":{"tools":[{"name":"list_databases","description":"List available Cli... [truncated]
+2026-01-06T15:54:44.761Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":2,"result":{"tools":[{"name":"list_databases","description":"List available Cli... [truncated]
+2026-01-06T15:54:44.766Z info: [MCP][clickhouse-playground] SSE transport closed
+2026-01-06T15:54:44.767Z info: [MCP][clickhouse-playground] -------------------------------------------------┐
+2026-01-06T15:54:44.768Z info: [MCP][clickhouse-playground] URL: http://mcp-clickhouse:8000/sse
+2026-01-06T15:54:44.768Z info: [MCP][clickhouse-playground] OAuth Required: false
+2026-01-06T15:54:44.768Z info: [MCP][clickhouse-playground] Capabilities: {"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools... [truncated]
+2026-01-06T15:54:44.768Z info: [MCP][clickhouse-playground] Tools: list_databases, list_tables, run_select_query
+2026-01-06T15:54:44.768Z info: [MCP][clickhouse-playground] Server Instructions: undefined
+2026-01-06T15:54:44.768Z info: [MCP][clickhouse-playground] Initialized in: 129ms
+2026-01-06T15:54:44.769Z info: [MCP][clickhouse-playground] -------------------------------------------------┘
+2026-01-06T15:54:44.769Z debug: [ServerConfigsDB.getAll] fetching all publicly shared mcp servers
+2026-01-06T15:54:44.781Z debug: Merged 3 app-level tools
+2026-01-06T15:54:44.781Z info: [MCP] Initialized with 1 configured server and 3 tools.
+2026-01-06T15:54:44.782Z info: OAuth reconnect manager initialized successfully.
+2026-01-06T15:54:44.782Z debug: Checking if agent permissions migration is needed
+2026-01-06T15:54:44.782Z debug: Ensuring required collections exist for permission system
+2026-01-06T15:54:44.785Z debug: Collection already exists: aclentries
+2026-01-06T15:54:44.785Z debug: Collection already exists: groups
+2026-01-06T15:54:44.786Z debug: Collection already exists: accessroles
+2026-01-06T15:54:44.787Z debug: Collection already exists: agents
+2026-01-06T15:54:44.788Z debug: Collection already exists: promptgroups
+2026-01-06T15:54:44.789Z debug: Collection already exists: projects
+2026-01-06T15:54:44.789Z debug: All required collections have been checked/created
+2026-01-06T15:54:44.805Z debug: Agent migration check completed
+{
+  totalToMigrate: 0,
+  globalEditAccess: 0,
+  globalViewAccess: 0,
+  privateAgents: 0,
+}
+2026-01-06T15:54:44.805Z debug: Checking if prompt permissions migration is needed
+2026-01-06T15:54:44.805Z debug: Ensuring required collections exist for permission system
+2026-01-06T15:54:44.806Z debug: Collection already exists: aclentries
+2026-01-06T15:54:44.807Z debug: Collection already exists: groups
+2026-01-06T15:54:44.808Z debug: Collection already exists: accessroles
+2026-01-06T15:54:44.809Z debug: Collection already exists: agents
+2026-01-06T15:54:44.811Z debug: Collection already exists: promptgroups
+2026-01-06T15:54:44.812Z debug: Collection already exists: projects
+2026-01-06T15:54:44.813Z debug: All required collections have been checked/created
+2026-01-06T15:54:44.827Z debug: Prompt migration check completed
+{
+  totalToMigrate: 0,
+  globalViewAccess: 0,
+  privateGroups: 0,
+}
+2026-01-06T15:54:44.828Z info: [StreamServices] Created in-memory stream services
+2026-01-06T15:54:44.829Z info: [GenerationJobManager] Configured with in-memory stores
+2026-01-06T15:54:44.829Z debug: [InMemoryJobStore] Initialized with cleanup interval
+2026-01-06T15:54:44.829Z debug: [GenerationJobManager] Initialized
+2026-01-06T15:58:06.229Z debug: [ServerConfigsDB.getAll] fetching all publicly shared mcp servers
+2026-01-06T15:58:06.468Z debug: [ServerConfigsDB.getAll] fetching mcp servers directly shared with the user with ID: 695d04142b2f610bed32c702
+2026-01-06T15:58:06.640Z info: [MCP][clickhouse-playground] Creating SSE transport: http://mcp-clickhouse:8000/sse
+2026-01-06T15:58:06.650Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{},"clientInfo":{"name"... [truncated]
+2026-01-06T15:58:06.656Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2025-06-18","capabilities":{"experimental":{},"p... [truncated]
+2026-01-06T15:58:06.656Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"notifications/initialized","jsonrpc":"2.0"}
+2026-01-06T15:58:06.663Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"ping","jsonrpc":"2.0","id":1}
+2026-01-06T15:58:06.669Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":1,"result":{}}
+2026-01-06T15:58:06.670Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"tools/list","jsonrpc":"2.0","id":2}
+2026-01-06T15:58:06.676Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":2,"result":{"tools":[{"name":"list_databases","description":"List available Cli... [truncated]
+2026-01-06T15:58:06.677Z debug: Cached 3 MCP server tools for clickhouse-playground (user: 695d04142b2f610bed32c702)
+2026-01-06T15:58:07.691Z error: Failed to fetch models from openAI API The server responded with status 401: Request failed with status code 401
+2026-01-06T15:58:07.818Z error: Failed to fetch models from openAI API The server responded with status 401: Request failed with status code 401
+2026-01-06T15:58:07.829Z error: Failed to fetch models from openAI API The server responded with status 401: Request failed with status code 401
+2026-01-06T15:58:19.769Z debug: [concurrency] User 695d04142b2f610bed32c702 incremented pending requests: 1/2
+2026-01-06T15:58:19.770Z debug: [InMemoryJobStore] Created job: c888c3fc-e06e-450f-9562-1f4d8172f698
+2026-01-06T15:58:19.770Z debug: [GenerationJobManager] Created job: c888c3fc-e06e-450f-9562-1f4d8172f698
+2026-01-06T15:58:19.788Z debug: [processAddedConvo] Called with addedConvo:
+{
+  hasAddedConvo: false,
+  addedConvoEndpoint: undefined,
+  addedConvoModel: undefined,
+  addedConvoAgentId: undefined,
+}
+2026-01-06T15:58:19.810Z debug: [BaseClient] Loading history:
+{
+  conversationId: "c888c3fc-e06e-450f-9562-1f4d8172f698",
+  parentMessageId: "00000000-0000-0000-0000-000000000000",
+}
+2026-01-06T15:58:20.045Z debug: [ServerConfigsDB.getAll] fetching all publicly shared mcp servers
+2026-01-06T15:58:20.057Z debug: [BaseClient] Context Count (1/2)
+{
+  remainingContextTokens: 16187,
+  maxContextTokens: 16200,
+}
+2026-01-06T15:58:20.057Z debug: [BaseClient] Context Count (2/2)
+{
+  remainingContextTokens: 16187,
+  maxContextTokens: 16200,
+}
+2026-01-06T15:58:20.058Z debug: [BaseClient] tokenCountMap:
+{
+  08296937-222f-4daa-83b6-e23c12f9113f: 10,
+}
+2026-01-06T15:58:20.058Z debug: [BaseClient]
+{
+  promptTokens: 13,
+  remainingContextTokens: 16187,
+  payloadSize: 1,
+  maxContextTokens: 16200,
+}
+2026-01-06T15:58:20.059Z debug: [BaseClient] tokenCountMap
+{
+  08296937-222f-4daa-83b6-e23c12f9113f: 10,
+}
+2026-01-06T15:58:20.059Z debug: [BaseClient] userMessage
+{
+  messageId: "08296937-222f-4daa-83b6-e23c12f9113f",
+  parentMessageId: "00000000-0000-0000-0000-000000000000",
+  conversationId: "c888c3fc-e06e-450f-9562-1f4d8172f698",
+  sender: "User",
+  text: "what data bases do we have",
+  isCreatedByUser: true,
+  tokenCount: 10,
+}
+2026-01-06T15:58:20.159Z debug: [saveConvo] api/app/clients/BaseClient.js - saveMessageToDatabase #saveConvo
+2026-01-06T15:58:20.171Z debug: [AgentStream] Client subscribed to c888c3fc-e06e-450f-9562-1f4d8172f698, resume: false
+2026-01-06T15:58:20.171Z debug: [InMemoryEventTransport] subscribe c888c3fc-e06e-450f-9562-1f4d8172f698: listeners=1
+2026-01-06T15:58:20.172Z debug: [InMemoryEventTransport] isFirstSubscriber c888c3fc-e06e-450f-9562-1f4d8172f698: count=1
+2026-01-06T15:58:20.172Z debug: [GenerationJobManager] Replaying 1 buffered events for c888c3fc-e06e-450f-9562-1f4d8172f698
+2026-01-06T15:58:20.172Z debug: [GenerationJobManager] First subscriber ready, resolving promise for c888c3fc-e06e-450f-9562-1f4d8172f698
+2026-01-06T15:58:20.185Z error: [api/server/controllers/agents/client.js #sendCompletion] Operation aborted 404 model 'tinydolphin:latest' not found
+
+Troubleshooting URL: https://js.... [truncated]
+2026-01-06T15:58:20.185Z error: [api/server/controllers/agents/client.js #sendCompletion] Unhandled error type 404 model 'tinydolphin:latest' not found
+
+Troubleshooting URL: https://... [truncated]
+2026-01-06T15:58:20.187Z debug: [spendTokens] conversationId: c888c3fc-e06e-450f-9562-1f4d8172f698 | Context: message | Token usage:
+{
+  promptTokens: 13,
+  completionTokens: 4,
+}
+2026-01-06T15:58:20.209Z debug: [ServerConfigsDB.getAll] fetching mcp servers directly shared with the user with ID: 695d04142b2f610bed32c702
+2026-01-06T15:58:20.213Z debug: [spendTokens] No transactions incurred against balance
+2026-01-06T15:58:20.229Z debug: [saveConvo] api/app/clients/BaseClient.js - saveMessageToDatabase #saveConvo
+2026-01-06T15:58:20.264Z debug: [InMemoryJobStore] Deleted job: c888c3fc-e06e-450f-9562-1f4d8172f698
+2026-01-06T15:58:20.265Z debug: [GenerationJobManager] Job completed: c888c3fc-e06e-450f-9562-1f4d8172f698
+2026-01-06T15:58:20.266Z debug: [concurrency] User 695d04142b2f610bed32c702 decremented pending requests: 0
+2026-01-06T15:58:20.267Z debug: [AgentStream] Client disconnected from c888c3fc-e06e-450f-9562-1f4d8172f698
+2026-01-06T15:58:20.321Z error: [api/server/controllers/agents/client.js #titleConvo] Error 404 model 'tinydolphin:latest' not found
+
+Troubleshooting URL: https://js.langchain.com/do... [truncated]
+2026-01-06T15:58:20.321Z debug: [695d04142b2f610bed32c702-c888c3fc-e06e-450f-9562-1f4d8172f698] No title generated
+2026-01-06T15:58:20.322Z debug: [disposeClient] Client disposed
+2026-01-06T15:58:34.077Z debug: [concurrency] User 695d04142b2f610bed32c702 incremented pending requests: 1/2
+2026-01-06T15:58:34.078Z debug: [InMemoryJobStore] Created job: c888c3fc-e06e-450f-9562-1f4d8172f698
+2026-01-06T15:58:34.078Z debug: [GenerationJobManager] Created job: c888c3fc-e06e-450f-9562-1f4d8172f698
+2026-01-06T15:58:34.091Z debug: [processAddedConvo] Called with addedConvo:
+{
+  hasAddedConvo: false,
+  addedConvoEndpoint: undefined,
+  addedConvoModel: undefined,
+  addedConvoAgentId: undefined,
+}
+2026-01-06T15:58:34.092Z debug: [BaseClient] Loading history:
+{
+  conversationId: "c888c3fc-e06e-450f-9562-1f4d8172f698",
+  parentMessageId: "aee1c03d-1d39-4e82-a370-021976ed13ed",
+}
+2026-01-06T15:58:34.100Z debug: [ServerConfigsDB.getAll] fetching all publicly shared mcp servers
+2026-01-06T15:58:34.114Z debug: [BaseClient] Context Count (1/2)
+{
+  remainingContextTokens: 7349,
+  maxContextTokens: 7376,
+}
+2026-01-06T15:58:34.115Z debug: [BaseClient] Context Count (2/2)
+{
+  remainingContextTokens: 7349,
+  maxContextTokens: 7376,
+}
+2026-01-06T15:58:34.115Z debug: [BaseClient] tokenCountMap:
+{
+  08296937-222f-4daa-83b6-e23c12f9113f: 10,
+  aee1c03d-1d39-4e82-a370-021976ed13ed: 4,
+  a2e97419-c144-4bda-aada-2f755033056f: 10,
+}
+2026-01-06T15:58:34.116Z debug: [BaseClient]
+{
+  promptTokens: 27,
+  remainingContextTokens: 7349,
+  payloadSize: 3,
+  maxContextTokens: 7376,
+}
+2026-01-06T15:58:34.116Z debug: [BaseClient] tokenCountMap
+{
+  08296937-222f-4daa-83b6-e23c12f9113f: 10,
+  aee1c03d-1d39-4e82-a370-021976ed13ed: 4,
+  a2e97419-c144-4bda-aada-2f755033056f: 10,
+}
+2026-01-06T15:58:34.116Z debug: [BaseClient] userMessage
+{
+  messageId: "a2e97419-c144-4bda-aada-2f755033056f",
+  parentMessageId: "aee1c03d-1d39-4e82-a370-021976ed13ed",
+  conversationId: "c888c3fc-e06e-450f-9562-1f4d8172f698",
+  sender: "User",
+  text: "what data bases do we have",
+  isCreatedByUser: true,
+  tokenCount: 10,
+}
+2026-01-06T15:58:34.152Z debug: [AgentStream] Client subscribed to c888c3fc-e06e-450f-9562-1f4d8172f698, resume: false
+2026-01-06T15:58:34.152Z debug: [InMemoryEventTransport] subscribe c888c3fc-e06e-450f-9562-1f4d8172f698: listeners=1
+2026-01-06T15:58:34.152Z debug: [InMemoryEventTransport] isFirstSubscriber c888c3fc-e06e-450f-9562-1f4d8172f698: count=1
+2026-01-06T15:58:34.152Z debug: [GenerationJobManager] Replaying 1 buffered events for c888c3fc-e06e-450f-9562-1f4d8172f698
+2026-01-06T15:58:34.152Z debug: [GenerationJobManager] First subscriber ready, resolving promise for c888c3fc-e06e-450f-9562-1f4d8172f698
+2026-01-06T15:58:34.153Z debug: [saveConvo] api/app/clients/BaseClient.js - saveMessageToDatabase #saveConvo
+2026-01-06T15:58:34.170Z error: [api/server/controllers/agents/client.js #sendCompletion] Operation aborted 404 model 'gemma:8b' not found
+
+Troubleshooting URL: https://js.langchain.... [truncated]
+2026-01-06T15:58:34.170Z error: [api/server/controllers/agents/client.js #sendCompletion] Unhandled error type 404 model 'gemma:8b' not found
+
+Troubleshooting URL: https://js.langcha... [truncated]
+2026-01-06T15:58:34.171Z debug: [spendTokens] conversationId: c888c3fc-e06e-450f-9562-1f4d8172f698 | Context: message | Token usage:
+{
+  promptTokens: 27,
+  completionTokens: 4,
+}
+2026-01-06T15:58:34.182Z debug: [spendTokens] No transactions incurred against balance
+2026-01-06T15:58:34.187Z debug: [ServerConfigsDB.getAll] fetching mcp servers directly shared with the user with ID: 695d04142b2f610bed32c702
+2026-01-06T15:58:34.200Z debug: [saveConvo] api/app/clients/BaseClient.js - saveMessageToDatabase #saveConvo
+2026-01-06T15:58:34.229Z debug: [InMemoryJobStore] Deleted job: c888c3fc-e06e-450f-9562-1f4d8172f698
+2026-01-06T15:58:34.230Z debug: [GenerationJobManager] Job completed: c888c3fc-e06e-450f-9562-1f4d8172f698
+2026-01-06T15:58:34.230Z debug: [concurrency] User 695d04142b2f610bed32c702 decremented pending requests: 0
+2026-01-06T15:58:34.231Z debug: [AgentStream] Client disconnected from c888c3fc-e06e-450f-9562-1f4d8172f698
+2026-01-06T15:58:34.237Z debug: [disposeClient] Client disposed
+2026-01-06T16:01:58.004Z debug: [ServerConfigsDB.getAll] fetching all publicly shared mcp servers
+2026-01-06T16:01:58.151Z debug: [ServerConfigsDB.getAll] fetching mcp servers directly shared with the user with ID: 695d04142b2f610bed32c702
+2026-01-06T16:01:58.511Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"ping","jsonrpc":"2.0","id":3}
+2026-01-06T16:01:58.522Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":3,"result":{}}
+2026-01-06T16:02:09.986Z debug: [concurrency] User 695d04142b2f610bed32c702 incremented pending requests: 1/2
+2026-01-06T16:02:09.986Z debug: [InMemoryJobStore] Created job: c8ce0f4d-1441-4840-b9c3-a3143b8b561f
+2026-01-06T16:02:09.986Z debug: [GenerationJobManager] Created job: c8ce0f4d-1441-4840-b9c3-a3143b8b561f
+2026-01-06T16:02:09.997Z debug: [processAddedConvo] Called with addedConvo:
+{
+  hasAddedConvo: false,
+  addedConvoEndpoint: undefined,
+  addedConvoModel: undefined,
+  addedConvoAgentId: undefined,
+}
+2026-01-06T16:02:09.998Z debug: [BaseClient] Loading history:
+{
+  conversationId: "c8ce0f4d-1441-4840-b9c3-a3143b8b561f",
+  parentMessageId: "00000000-0000-0000-0000-000000000000",
+}
+2026-01-06T16:02:10.003Z debug: [ServerConfigsDB.getAll] fetching all publicly shared mcp servers
+2026-01-06T16:02:10.009Z debug: [BaseClient] Context Count (1/2)
+{
+  remainingContextTokens: 7364,
+  maxContextTokens: 7376,
+}
+2026-01-06T16:02:10.009Z debug: [BaseClient] Context Count (2/2)
+{
+  remainingContextTokens: 7364,
+  maxContextTokens: 7376,
+}
+2026-01-06T16:02:10.010Z debug: [BaseClient] tokenCountMap:
+{
+  88fa3db3-5a2c-440b-b6ee-7b576a449f83: 9,
+}
+2026-01-06T16:02:10.010Z debug: [BaseClient]
+{
+  promptTokens: 12,
+  remainingContextTokens: 7364,
+  payloadSize: 1,
+  maxContextTokens: 7376,
+}
+2026-01-06T16:02:10.010Z debug: [BaseClient] tokenCountMap
+{
+  88fa3db3-5a2c-440b-b6ee-7b576a449f83: 9,
+}
+2026-01-06T16:02:10.010Z debug: [BaseClient] userMessage
+{
+  messageId: "88fa3db3-5a2c-440b-b6ee-7b576a449f83",
+  parentMessageId: "00000000-0000-0000-0000-000000000000",
+  conversationId: "c8ce0f4d-1441-4840-b9c3-a3143b8b561f",
+  sender: "User",
+  text: "what databases do i have",
+  isCreatedByUser: true,
+  tokenCount: 9,
+}
+2026-01-06T16:02:10.049Z debug: [saveConvo] api/app/clients/BaseClient.js - saveMessageToDatabase #saveConvo
+2026-01-06T16:02:10.061Z error: [api/server/controllers/agents/client.js #sendCompletion] Operation aborted 404 model 'gemma:8b' not found
+
+Troubleshooting URL: https://js.langchain.... [truncated]
+2026-01-06T16:02:10.062Z error: [api/server/controllers/agents/client.js #sendCompletion] Unhandled error type 404 model 'gemma:8b' not found
+
+Troubleshooting URL: https://js.langcha... [truncated]
+2026-01-06T16:02:10.062Z debug: [spendTokens] conversationId: c8ce0f4d-1441-4840-b9c3-a3143b8b561f | Context: message | Token usage:
+{
+  promptTokens: 12,
+  completionTokens: 4,
+}
+2026-01-06T16:02:10.082Z debug: [spendTokens] No transactions incurred against balance
+2026-01-06T16:02:10.083Z debug: [AgentStream] Client subscribed to c8ce0f4d-1441-4840-b9c3-a3143b8b561f, resume: false
+2026-01-06T16:02:10.084Z debug: [InMemoryEventTransport] subscribe c8ce0f4d-1441-4840-b9c3-a3143b8b561f: listeners=1
+2026-01-06T16:02:10.084Z debug: [InMemoryEventTransport] isFirstSubscriber c8ce0f4d-1441-4840-b9c3-a3143b8b561f: count=1
+2026-01-06T16:02:10.084Z debug: [GenerationJobManager] Replaying 1 buffered events for c8ce0f4d-1441-4840-b9c3-a3143b8b561f
+2026-01-06T16:02:10.084Z debug: [GenerationJobManager] First subscriber ready, resolving promise for c8ce0f4d-1441-4840-b9c3-a3143b8b561f
+2026-01-06T16:02:10.103Z debug: [saveConvo] api/app/clients/BaseClient.js - saveMessageToDatabase #saveConvo
+2026-01-06T16:02:10.118Z debug: [ServerConfigsDB.getAll] fetching mcp servers directly shared with the user with ID: 695d04142b2f610bed32c702
+2026-01-06T16:02:10.128Z debug: [InMemoryJobStore] Deleted job: c8ce0f4d-1441-4840-b9c3-a3143b8b561f
+2026-01-06T16:02:10.129Z debug: [GenerationJobManager] Job completed: c8ce0f4d-1441-4840-b9c3-a3143b8b561f
+2026-01-06T16:02:10.129Z debug: [concurrency] User 695d04142b2f610bed32c702 decremented pending requests: 0
+2026-01-06T16:02:10.131Z debug: [AgentStream] Client disconnected from c8ce0f4d-1441-4840-b9c3-a3143b8b561f
+2026-01-06T16:02:10.192Z error: [api/server/controllers/agents/client.js #titleConvo] Error 404 model 'gemma:8b' not found
+
+Troubleshooting URL: https://js.langchain.com/docs/trouble... [truncated]
+2026-01-06T16:02:10.193Z debug: [695d04142b2f610bed32c702-c8ce0f4d-1441-4840-b9c3-a3143b8b561f] No title generated
+2026-01-06T16:02:10.194Z debug: [disposeClient] Client disposed
+2026-01-06T16:04:39.556Z info: Cleaning up FlowStateManager intervals...
+2026-01-06T16:04:46.624Z info: Mongo Connection options
+2026-01-06T16:04:46.627Z info: {
+  "bufferCommands": false,
+  "autoIndex": false,
+  "autoCreate": false
+}
+2026-01-06T16:04:46.664Z info: Connected to MongoDB
+2026-01-06T16:04:46.665Z info: [indexSync] Starting index synchronization check...
+2026-01-06T16:04:46.793Z info: [getAppConfig] App configuration not initialized. Initializing AppService...
+2026-01-06T16:04:46.800Z info: Custom config file loaded:
+2026-01-06T16:04:46.801Z info: {
+  "version": "1.3.1",
+  "cache": true,
+  "endpoints": {
+    "custom": [
+      {
+        "name": "Ollama",
+        "apiKey": "ollama",
+        "baseU... [truncated]
+2026-01-06T16:04:46.801Z debug: Custom config:
+{
+  version: "1.3.1",
+  cache: true,
+    // 1 custom(s)
+    endpoints.custom: [{"name":"Ollama","apiKey":"ollama","baseURL":"http://host.docker.internal:11434/v1/","models":{"defa... [truncated]],
+    0.name: "Ollama",
+    0.apiKey: "ollama",
+    0.baseURL: "http://host.docker.internal:11434/v1/",
+    // 2 default(s)
+    models.default: ["tinydolphin:latest","qwen3:8b"],
+    default.0: "tinydolphin:latest",
+    default.1: "qwen3:8b",
+    models.fetch: true,
+    0.titleConvo: true,
+    0.titleModel: "current_model",
+    0.summarize: false,
+    0.summaryModel: "current_model",
+    0.forcePrompt: false,
+    0.modelDisplayLabel: "Ollama",
+    clickhouse-playground.type: "sse",
+    clickhouse-playground.url: "http://mcp-clickhouse:8000/sse",
+}
+2026-01-06T16:04:46.814Z debug: Turnstile is DISABLED (no siteKey provided).
+2026-01-06T16:04:46.816Z warn: Default value for CREDS_KEY is being used.
+2026-01-06T16:04:46.816Z warn: Default value for CREDS_IV is being used.
+2026-01-06T16:04:46.817Z warn: Default value for JWT_SECRET is being used.
+2026-01-06T16:04:46.817Z warn: Default value for JWT_REFRESH_SECRET is being used.
+2026-01-06T16:04:46.817Z info: Please replace any default secret values.
+2026-01-06T16:04:46.817Z info: ​
+
+    For your convenience, use this tool to generate your own secret values:
+    https://www.librechat.ai/toolkit/creds_generator
+
+    ​
+2026-01-06T16:04:46.830Z info: RAG API is running and reachable at http://rag_api:8000.
+2026-01-06T16:04:46.834Z debug: Role 'USER': Preserving existing permissions for 'PROMPTS'
+2026-01-06T16:04:46.834Z debug: Role 'USER': Preserving existing permissions for 'BOOKMARKS'
+2026-01-06T16:04:46.834Z debug: Role 'USER': Preserving existing permissions for 'MEMORIES'
+2026-01-06T16:04:46.834Z debug: Role 'USER': Preserving existing permissions for 'MULTI_CONVO'
+2026-01-06T16:04:46.834Z debug: Role 'USER': Preserving existing permissions for 'AGENTS'
+2026-01-06T16:04:46.834Z debug: Role 'USER': Preserving existing permissions for 'TEMPORARY_CHAT'
+2026-01-06T16:04:46.834Z debug: Role 'USER': Preserving existing permissions for 'RUN_CODE'
+2026-01-06T16:04:46.834Z debug: Role 'USER': Preserving existing permissions for 'WEB_SEARCH'
+2026-01-06T16:04:46.834Z debug: Role 'USER': Preserving existing permissions for 'PEOPLE_PICKER'
+2026-01-06T16:04:46.834Z debug: Role 'USER': Preserving existing permissions for 'MARKETPLACE'
+2026-01-06T16:04:46.834Z debug: Role 'USER': Preserving existing permissions for 'FILE_SEARCH'
+2026-01-06T16:04:46.835Z debug: Role 'USER': Preserving existing permissions for 'FILE_CITATIONS'
+2026-01-06T16:04:46.835Z debug: Role 'USER': Preserving existing permissions for 'MCP_SERVERS'
+2026-01-06T16:04:46.837Z debug: Role 'ADMIN': Preserving existing permissions for 'PROMPTS'
+2026-01-06T16:04:46.837Z debug: Role 'ADMIN': Preserving existing permissions for 'BOOKMARKS'
+2026-01-06T16:04:46.837Z debug: Role 'ADMIN': Preserving existing permissions for 'MEMORIES'
+2026-01-06T16:04:46.837Z debug: Role 'ADMIN': Preserving existing permissions for 'MULTI_CONVO'
+2026-01-06T16:04:46.837Z debug: Role 'ADMIN': Preserving existing permissions for 'AGENTS'
+2026-01-06T16:04:46.837Z debug: Role 'ADMIN': Preserving existing permissions for 'TEMPORARY_CHAT'
+2026-01-06T16:04:46.837Z debug: Role 'ADMIN': Preserving existing permissions for 'RUN_CODE'
+2026-01-06T16:04:46.837Z debug: Role 'ADMIN': Preserving existing permissions for 'WEB_SEARCH'
+2026-01-06T16:04:46.837Z debug: Role 'ADMIN': Preserving existing permissions for 'PEOPLE_PICKER'
+2026-01-06T16:04:46.837Z debug: Role 'ADMIN': Preserving existing permissions for 'MARKETPLACE'
+2026-01-06T16:04:46.837Z debug: Role 'ADMIN': Preserving existing permissions for 'FILE_SEARCH'
+2026-01-06T16:04:46.838Z debug: Role 'ADMIN': Preserving existing permissions for 'FILE_CITATIONS'
+2026-01-06T16:04:46.838Z debug: Role 'ADMIN': Preserving existing permissions for 'MCP_SERVERS'
+2026-01-06T16:04:46.848Z info: Server listening on all interfaces at port 3080. Use http://localhost:3080 to access it
+2026-01-06T16:04:46.849Z info: [MCPServersRegistry] Creating new instance
+2026-01-06T16:04:46.882Z info: [MCP][clickhouse-playground] Creating SSE transport: http://mcp-clickhouse:8000/sse
+2026-01-06T16:04:46.910Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{},"clientInfo":{"name"... [truncated]
+2026-01-06T16:04:46.922Z debug: [MEILI_SYNC:meili-index-sync] Creating initial flow state
+2026-01-06T16:04:46.930Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2025-06-18","capabilities":{"experimental":{},"p... [truncated]
+2026-01-06T16:04:46.933Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"notifications/initialized","jsonrpc":"2.0"}
+2026-01-06T16:04:46.949Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"ping","jsonrpc":"2.0","id":1}
+2026-01-06T16:04:46.958Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":1,"result":{}}
+2026-01-06T16:04:46.958Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"tools/list","jsonrpc":"2.0","id":2}
+2026-01-06T16:04:46.959Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"tools/list","jsonrpc":"2.0","id":3}
+2026-01-06T16:04:46.973Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":2,"result":{"tools":[{"name":"list_databases","description":"List available Cli... [truncated]
+2026-01-06T16:04:46.975Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":3,"result":{"tools":[{"name":"list_databases","description":"List available Cli... [truncated]
+2026-01-06T16:04:46.981Z info: [MCP][clickhouse-playground] SSE transport closed
+2026-01-06T16:04:46.982Z info: [MCP][clickhouse-playground] -------------------------------------------------┐
+2026-01-06T16:04:46.982Z info: [MCP][clickhouse-playground] URL: http://mcp-clickhouse:8000/sse
+2026-01-06T16:04:46.982Z info: [MCP][clickhouse-playground] OAuth Required: false
+2026-01-06T16:04:46.982Z info: [MCP][clickhouse-playground] Capabilities: {"experimental":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools... [truncated]
+2026-01-06T16:04:46.982Z info: [MCP][clickhouse-playground] Tools: list_databases, list_tables, run_select_query
+2026-01-06T16:04:46.983Z info: [MCP][clickhouse-playground] Server Instructions: undefined
+2026-01-06T16:04:46.983Z info: [MCP][clickhouse-playground] Initialized in: 130ms
+2026-01-06T16:04:46.983Z info: [MCP][clickhouse-playground] -------------------------------------------------┘
+2026-01-06T16:04:46.984Z debug: [ServerConfigsDB.getAll] fetching all publicly shared mcp servers
+2026-01-06T16:04:46.998Z debug: Merged 3 app-level tools
+2026-01-06T16:04:46.998Z info: [MCP] Initialized with 1 configured server and 3 tools.
+2026-01-06T16:04:46.999Z info: OAuth reconnect manager initialized successfully.
+2026-01-06T16:04:46.999Z debug: Checking if agent permissions migration is needed
+2026-01-06T16:04:46.999Z debug: Ensuring required collections exist for permission system
+2026-01-06T16:04:47.004Z debug: Collection already exists: aclentries
+2026-01-06T16:04:47.005Z debug: Collection already exists: groups
+2026-01-06T16:04:47.007Z debug: Collection already exists: accessroles
+2026-01-06T16:04:47.009Z debug: Collection already exists: agents
+2026-01-06T16:04:47.010Z debug: Collection already exists: promptgroups
+2026-01-06T16:04:47.012Z debug: Collection already exists: projects
+2026-01-06T16:04:47.013Z debug: All required collections have been checked/created
+2026-01-06T16:04:47.014Z info: [indexSync] Messages are fully synced: 10/10
+2026-01-06T16:04:47.019Z info: [indexSync] Conversations are fully synced: 3/3
+2026-01-06T16:04:47.019Z debug: [MEILI_SYNC:meili-index-sync] Flow deleted
+2026-01-06T16:04:47.019Z debug: [indexSync] Flow state cleaned up
+2026-01-06T16:04:47.020Z warn: [FlowStateManager] Cannot complete flow - flow state not found
+2026-01-06T16:04:47.020Z debug: [indexSync] No sync was needed
+2026-01-06T16:04:47.030Z debug: Agent migration check completed
+{
+  totalToMigrate: 0,
+  globalEditAccess: 0,
+  globalViewAccess: 0,
+  privateAgents: 0,
+}
+2026-01-06T16:04:47.030Z debug: Checking if prompt permissions migration is needed
+2026-01-06T16:04:47.030Z debug: Ensuring required collections exist for permission system
+2026-01-06T16:04:47.032Z debug: Collection already exists: aclentries
+2026-01-06T16:04:47.033Z debug: Collection already exists: groups
+2026-01-06T16:04:47.034Z debug: Collection already exists: accessroles
+2026-01-06T16:04:47.035Z debug: Collection already exists: agents
+2026-01-06T16:04:47.036Z debug: Collection already exists: promptgroups
+2026-01-06T16:04:47.037Z debug: Collection already exists: projects
+2026-01-06T16:04:47.037Z debug: All required collections have been checked/created
+2026-01-06T16:04:47.047Z debug: Prompt migration check completed
+{
+  totalToMigrate: 0,
+  globalViewAccess: 0,
+  privateGroups: 0,
+}
+2026-01-06T16:04:47.048Z info: [StreamServices] Created in-memory stream services
+2026-01-06T16:04:47.048Z info: [GenerationJobManager] Configured with in-memory stores
+2026-01-06T16:04:47.048Z debug: [InMemoryJobStore] Initialized with cleanup interval
+2026-01-06T16:04:47.049Z debug: [GenerationJobManager] Initialized
+2026-01-06T16:04:53.149Z debug: [ServerConfigsDB.getAll] fetching all publicly shared mcp servers
+2026-01-06T16:04:53.285Z debug: [ServerConfigsDB.getAll] fetching mcp servers directly shared with the user with ID: 695d04142b2f610bed32c702
+2026-01-06T16:04:53.462Z info: [MCP][clickhouse-playground] Creating SSE transport: http://mcp-clickhouse:8000/sse
+2026-01-06T16:04:53.472Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{},"clientInfo":{"name"... [truncated]
+2026-01-06T16:04:53.479Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":0,"result":{"protocolVersion":"2025-06-18","capabilities":{"experimental":{},"p... [truncated]
+2026-01-06T16:04:53.480Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"notifications/initialized","jsonrpc":"2.0"}
+2026-01-06T16:04:53.485Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"ping","jsonrpc":"2.0","id":1}
+2026-01-06T16:04:53.490Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":1,"result":{}}
+2026-01-06T16:04:53.491Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"tools/list","jsonrpc":"2.0","id":2}
+2026-01-06T16:04:53.496Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":2,"result":{"tools":[{"name":"list_databases","description":"List available Cli... [truncated]
+2026-01-06T16:04:53.497Z debug: Cached 3 MCP server tools for clickhouse-playground (user: 695d04142b2f610bed32c702)
+2026-01-06T16:04:54.385Z error: Failed to fetch models from openAI API The server responded with status 401: Request failed with status code 401
+2026-01-06T16:04:54.435Z error: Failed to fetch models from openAI API The server responded with status 401: Request failed with status code 401
+2026-01-06T16:04:54.442Z error: Failed to fetch models from openAI API The server responded with status 401: Request failed with status code 401
+2026-01-06T16:05:04.245Z debug: [concurrency] User 695d04142b2f610bed32c702 incremented pending requests: 1/2
+2026-01-06T16:05:04.247Z debug: [InMemoryJobStore] Created job: 1cb99c19-7f99-4c69-8361-447c568e2ebb
+2026-01-06T16:05:04.248Z debug: [GenerationJobManager] Created job: 1cb99c19-7f99-4c69-8361-447c568e2ebb
+2026-01-06T16:05:04.283Z debug: [processAddedConvo] Called with addedConvo:
+{
+  hasAddedConvo: false,
+  addedConvoEndpoint: undefined,
+  addedConvoModel: undefined,
+  addedConvoAgentId: undefined,
+}
+2026-01-06T16:05:04.307Z debug: [BaseClient] Loading history:
+{
+  conversationId: "1cb99c19-7f99-4c69-8361-447c568e2ebb",
+  parentMessageId: "00000000-0000-0000-0000-000000000000",
+}
+2026-01-06T16:05:04.531Z debug: [ServerConfigsDB.getAll] fetching all publicly shared mcp servers
+2026-01-06T16:05:04.550Z debug: [BaseClient] Context Count (1/2)
+{
+  remainingContextTokens: 36854,
+  maxContextTokens: 36864,
+}
+2026-01-06T16:05:04.550Z debug: [BaseClient] Context Count (2/2)
+{
+  remainingContextTokens: 36854,
+  maxContextTokens: 36864,
+}
+2026-01-06T16:05:04.551Z debug: [BaseClient] tokenCountMap:
+{
+  6f3a64a9-6889-4602-b362-5da0b5bf0046: 7,
+}
+2026-01-06T16:05:04.551Z debug: [BaseClient]
+{
+  promptTokens: 10,
+  remainingContextTokens: 36854,
+  payloadSize: 1,
+  maxContextTokens: 36864,
+}
+2026-01-06T16:05:04.553Z debug: [BaseClient] tokenCountMap
+{
+  6f3a64a9-6889-4602-b362-5da0b5bf0046: 7,
+}
+2026-01-06T16:05:04.555Z debug: [BaseClient] userMessage
+{
+  messageId: "6f3a64a9-6889-4602-b362-5da0b5bf0046",
+  parentMessageId: "00000000-0000-0000-0000-000000000000",
+  conversationId: "1cb99c19-7f99-4c69-8361-447c568e2ebb",
+  sender: "User",
+  text: "list the databases",
+  isCreatedByUser: true,
+  tokenCount: 7,
+}
+2026-01-06T16:05:04.652Z debug: [AgentStream] Client subscribed to 1cb99c19-7f99-4c69-8361-447c568e2ebb, resume: false
+2026-01-06T16:05:04.653Z debug: [InMemoryEventTransport] subscribe 1cb99c19-7f99-4c69-8361-447c568e2ebb: listeners=1
+2026-01-06T16:05:04.653Z debug: [InMemoryEventTransport] isFirstSubscriber 1cb99c19-7f99-4c69-8361-447c568e2ebb: count=1
+2026-01-06T16:05:04.653Z debug: [GenerationJobManager] Replaying 1 buffered events for 1cb99c19-7f99-4c69-8361-447c568e2ebb
+2026-01-06T16:05:04.653Z debug: [GenerationJobManager] First subscriber ready, resolving promise for 1cb99c19-7f99-4c69-8361-447c568e2ebb
+2026-01-06T16:05:04.672Z error: [api/server/controllers/agents/client.js #sendCompletion] Operation aborted 404 model 'qwen3:8b' not found
+
+Troubleshooting URL: https://js.langchain.... [truncated]
+2026-01-06T16:05:04.673Z error: [api/server/controllers/agents/client.js #sendCompletion] Unhandled error type 404 model 'qwen3:8b' not found
+
+Troubleshooting URL: https://js.langcha... [truncated]
+2026-01-06T16:05:04.674Z debug: [spendTokens] conversationId: 1cb99c19-7f99-4c69-8361-447c568e2ebb | Context: message | Token usage:
+{
+  promptTokens: 10,
+  completionTokens: 4,
+}
+2026-01-06T16:05:04.687Z debug: [saveConvo] api/app/clients/BaseClient.js - saveMessageToDatabase #saveConvo
+2026-01-06T16:05:04.698Z debug: [spendTokens] No transactions incurred against balance
+2026-01-06T16:05:04.707Z debug: [ServerConfigsDB.getAll] fetching mcp servers directly shared with the user with ID: 695d04142b2f610bed32c702
+2026-01-06T16:05:04.762Z debug: [saveConvo] api/app/clients/BaseClient.js - saveMessageToDatabase #saveConvo
+2026-01-06T16:05:04.796Z debug: [InMemoryJobStore] Deleted job: 1cb99c19-7f99-4c69-8361-447c568e2ebb
+2026-01-06T16:05:04.796Z debug: [GenerationJobManager] Job completed: 1cb99c19-7f99-4c69-8361-447c568e2ebb
+2026-01-06T16:05:04.796Z debug: [concurrency] User 695d04142b2f610bed32c702 decremented pending requests: 0
+2026-01-06T16:05:04.797Z debug: [AgentStream] Client disconnected from 1cb99c19-7f99-4c69-8361-447c568e2ebb
+2026-01-06T16:05:04.842Z error: [api/server/controllers/agents/client.js #titleConvo] Error 404 model 'qwen3:8b' not found
+
+Troubleshooting URL: https://js.langchain.com/docs/trouble... [truncated]
+2026-01-06T16:05:04.843Z debug: [695d04142b2f610bed32c702-1cb99c19-7f99-4c69-8361-447c568e2ebb] No title generated
+2026-01-06T16:05:04.843Z debug: [disposeClient] Client disposed
+2026-01-06T16:05:41.239Z debug: [concurrency] User 695d04142b2f610bed32c702 incremented pending requests: 1/2
+2026-01-06T16:05:41.240Z debug: [InMemoryJobStore] Created job: df05af82-29a2-4b0e-9d1d-0ae9519978b7
+2026-01-06T16:05:41.240Z debug: [GenerationJobManager] Created job: df05af82-29a2-4b0e-9d1d-0ae9519978b7
+2026-01-06T16:05:41.255Z debug: [processAddedConvo] Called with addedConvo:
+{
+  hasAddedConvo: false,
+  addedConvoEndpoint: undefined,
+  addedConvoModel: undefined,
+  addedConvoAgentId: undefined,
+}
+2026-01-06T16:05:41.256Z debug: [BaseClient] Loading history:
+{
+  conversationId: "df05af82-29a2-4b0e-9d1d-0ae9519978b7",
+  parentMessageId: "00000000-0000-0000-0000-000000000000",
+}
+2026-01-06T16:05:41.262Z debug: [ServerConfigsDB.getAll] fetching all publicly shared mcp servers
+2026-01-06T16:05:41.272Z debug: [BaseClient] Context Count (1/2)
+{
+  remainingContextTokens: 36856,
+  maxContextTokens: 36864,
+}
+2026-01-06T16:05:41.273Z debug: [BaseClient] Context Count (2/2)
+{
+  remainingContextTokens: 36856,
+  maxContextTokens: 36864,
+}
+2026-01-06T16:05:41.273Z debug: [BaseClient] tokenCountMap:
+{
+  1dd576e0-f7dc-4341-bd31-84ef3112ef32: 5,
+}
+2026-01-06T16:05:41.274Z debug: [BaseClient]
+{
+  promptTokens: 8,
+  remainingContextTokens: 36856,
+  payloadSize: 1,
+  maxContextTokens: 36864,
+}
+2026-01-06T16:05:41.274Z debug: [BaseClient] tokenCountMap
+{
+  1dd576e0-f7dc-4341-bd31-84ef3112ef32: 5,
+}
+2026-01-06T16:05:41.275Z debug: [BaseClient] userMessage
+{
+  messageId: "1dd576e0-f7dc-4341-bd31-84ef3112ef32",
+  parentMessageId: "00000000-0000-0000-0000-000000000000",
+  conversationId: "df05af82-29a2-4b0e-9d1d-0ae9519978b7",
+  sender: "User",
+  text: "hi",
+  isCreatedByUser: true,
+  tokenCount: 5,
+}
+2026-01-06T16:05:41.323Z debug: [saveConvo] api/app/clients/BaseClient.js - saveMessageToDatabase #saveConvo
+2026-01-06T16:05:41.340Z error: [api/server/controllers/agents/client.js #sendCompletion] Operation aborted 404 model 'qwen3:8b' not found
+
+Troubleshooting URL: https://js.langchain.... [truncated]
+2026-01-06T16:05:41.340Z error: [api/server/controllers/agents/client.js #sendCompletion] Unhandled error type 404 model 'qwen3:8b' not found
+
+Troubleshooting URL: https://js.langcha... [truncated]
+2026-01-06T16:05:41.342Z debug: [spendTokens] conversationId: df05af82-29a2-4b0e-9d1d-0ae9519978b7 | Context: message | Token usage:
+{
+  promptTokens: 8,
+  completionTokens: 4,
+}
+2026-01-06T16:05:41.353Z debug: [spendTokens] No transactions incurred against balance
+2026-01-06T16:05:41.359Z debug: [AgentStream] Client subscribed to df05af82-29a2-4b0e-9d1d-0ae9519978b7, resume: false
+2026-01-06T16:05:41.360Z debug: [InMemoryEventTransport] subscribe df05af82-29a2-4b0e-9d1d-0ae9519978b7: listeners=1
+2026-01-06T16:05:41.360Z debug: [InMemoryEventTransport] isFirstSubscriber df05af82-29a2-4b0e-9d1d-0ae9519978b7: count=1
+2026-01-06T16:05:41.360Z debug: [GenerationJobManager] Replaying 1 buffered events for df05af82-29a2-4b0e-9d1d-0ae9519978b7
+2026-01-06T16:05:41.360Z debug: [GenerationJobManager] First subscriber ready, resolving promise for df05af82-29a2-4b0e-9d1d-0ae9519978b7
+2026-01-06T16:05:41.383Z debug: [saveConvo] api/app/clients/BaseClient.js - saveMessageToDatabase #saveConvo
+2026-01-06T16:05:41.402Z debug: [ServerConfigsDB.getAll] fetching mcp servers directly shared with the user with ID: 695d04142b2f610bed32c702
+2026-01-06T16:05:41.422Z debug: [InMemoryJobStore] Deleted job: df05af82-29a2-4b0e-9d1d-0ae9519978b7
+2026-01-06T16:05:41.422Z debug: [GenerationJobManager] Job completed: df05af82-29a2-4b0e-9d1d-0ae9519978b7
+2026-01-06T16:05:41.423Z debug: [concurrency] User 695d04142b2f610bed32c702 decremented pending requests: 0
+2026-01-06T16:05:41.424Z debug: [AgentStream] Client disconnected from df05af82-29a2-4b0e-9d1d-0ae9519978b7
+2026-01-06T16:05:41.485Z error: [api/server/controllers/agents/client.js #titleConvo] Error 404 model 'qwen3:8b' not found
+
+Troubleshooting URL: https://js.langchain.com/docs/trouble... [truncated]
+2026-01-06T16:05:41.485Z debug: [695d04142b2f610bed32c702-df05af82-29a2-4b0e-9d1d-0ae9519978b7] No title generated
+2026-01-06T16:05:41.485Z debug: [disposeClient] Client disposed
+2026-01-06T16:47:50.982Z debug: [ServerConfigsDB.getAll] fetching all publicly shared mcp servers
+2026-01-06T16:47:55.721Z debug: [ServerConfigsDB.getAll] fetching mcp servers directly shared with the user with ID: 695d04142b2f610bed32c702
+2026-01-06T16:47:55.864Z debug: [MCP][clickhouse-playground] Transport sending: {"method":"ping","jsonrpc":"2.0","id":3}
+2026-01-06T16:47:55.960Z debug: [MCP][clickhouse-playground] Transport received: {"jsonrpc":"2.0","id":3,"result":{}}
+2026-01-06T16:48:01.471Z debug: [concurrency] User 695d04142b2f610bed32c702 incremented pending requests: 1/2
+2026-01-06T16:48:01.472Z debug: [InMemoryJobStore] Created job: 1697e396-5305-41ad-afc9-b40118f606ba
+2026-01-06T16:48:01.472Z debug: [GenerationJobManager] Created job: 1697e396-5305-41ad-afc9-b40118f606ba
+2026-01-06T16:48:01.478Z debug: [processAddedConvo] Called with addedConvo:
+{
+  hasAddedConvo: false,
+  addedConvoEndpoint: undefined,
+  addedConvoModel: undefined,
+  addedConvoAgentId: undefined,
+}
+2026-01-06T16:48:01.485Z debug: [BaseClient] Loading history:
+{
+  conversationId: "1697e396-5305-41ad-afc9-b40118f606ba",
+  parentMessageId: "00000000-0000-0000-0000-000000000000",
+}
+2026-01-06T16:48:01.490Z debug: [ServerConfigsDB.getAll] fetching all publicly shared mcp servers
+2026-01-06T16:48:01.496Z debug: [BaseClient] Context Count (1/2)
+{
+  remainingContextTokens: 36856,
+  maxContextTokens: 36864,
+}
+2026-01-06T16:48:01.497Z debug: [BaseClient] Context Count (2/2)
+{
+  remainingContextTokens: 36856,
+  maxContextTokens: 36864,
+}
+2026-01-06T16:48:01.497Z debug: [BaseClient] tokenCountMap:
+{
+  f404773f-8e9c-432f-9dc2-efb8745d79fe: 5,
+}
+2026-01-06T16:48:01.497Z debug: [BaseClient]
+{
+  promptTokens: 8,
+  remainingContextTokens: 36856,
+  payloadSize: 1,
+  maxContextTokens: 36864,
+}
+2026-01-06T16:48:01.497Z debug: [BaseClient] tokenCountMap
+{
+  f404773f-8e9c-432f-9dc2-efb8745d79fe: 5,
+}
+2026-01-06T16:48:01.497Z debug: [BaseClient] userMessage
+{
+  messageId: "f404773f-8e9c-432f-9dc2-efb8745d79fe",
+  parentMessageId: "00000000-0000-0000-0000-000000000000",
+  conversationId: "1697e396-5305-41ad-afc9-b40118f606ba",
+  sender: "User",
+  text: "hi",
+  isCreatedByUser: true,
+  tokenCount: 5,
+}
+2026-01-06T16:48:01.518Z debug: [AgentStream] Client subscribed to 1697e396-5305-41ad-afc9-b40118f606ba, resume: false
+2026-01-06T16:48:01.519Z debug: [InMemoryEventTransport] subscribe 1697e396-5305-41ad-afc9-b40118f606ba: listeners=1
+2026-01-06T16:48:01.519Z debug: [InMemoryEventTransport] isFirstSubscriber 1697e396-5305-41ad-afc9-b40118f606ba: count=1
+2026-01-06T16:48:01.519Z debug: [GenerationJobManager] Replaying 1 buffered events for 1697e396-5305-41ad-afc9-b40118f606ba
+2026-01-06T16:48:01.519Z debug: [GenerationJobManager] First subscriber ready, resolving promise for 1697e396-5305-41ad-afc9-b40118f606ba
+2026-01-06T16:48:01.521Z error: [api/server/controllers/agents/client.js #sendCompletion] Operation aborted 404 model 'qwen3:8b' not found
+
+Troubleshooting URL: https://js.langchain.... [truncated]
+2026-01-06T16:48:01.522Z error: [api/server/controllers/agents/client.js #sendCompletion] Unhandled error type 404 model 'qwen3:8b' not found
+
+Troubleshooting URL: https://js.langcha... [truncated]
+2026-01-06T16:48:01.522Z debug: [spendTokens] conversationId: 1697e396-5305-41ad-afc9-b40118f606ba | Context: message | Token usage:
+{
+  promptTokens: 8,
+  completionTokens: 4,
+}
+2026-01-06T16:48:01.524Z debug: [saveConvo] api/app/clients/BaseClient.js - saveMessageToDatabase #saveConvo
+2026-01-06T16:48:01.532Z debug: [spendTokens] No transactions incurred against balance
+2026-01-06T16:48:01.535Z debug: [ServerConfigsDB.getAll] fetching mcp servers directly shared with the user with ID: 695d04142b2f610bed32c702
+2026-01-06T16:48:01.547Z debug: [saveConvo] api/app/clients/BaseClient.js - saveMessageToDatabase #saveConvo
+2026-01-06T16:48:01.565Z debug: [InMemoryJobStore] Deleted job: 1697e396-5305-41ad-afc9-b40118f606ba
+2026-01-06T16:48:01.565Z debug: [GenerationJobManager] Job completed: 1697e396-5305-41ad-afc9-b40118f606ba
+2026-01-06T16:48:01.565Z debug: [concurrency] User 695d04142b2f610bed32c702 decremented pending requests: 0
+2026-01-06T16:48:01.566Z debug: [AgentStream] Client disconnected from 1697e396-5305-41ad-afc9-b40118f606ba
+2026-01-06T16:48:01.592Z error: [api/server/controllers/agents/client.js #titleConvo] Error 404 model 'qwen3:8b' not found
+
+Troubleshooting URL: https://js.langchain.com/docs/trouble... [truncated]
+2026-01-06T16:48:01.593Z debug: [695d04142b2f610bed32c702-1697e396-5305-41ad-afc9-b40118f606ba] No title generated
+2026-01-06T16:48:01.593Z debug: [disposeClient] Client disposed

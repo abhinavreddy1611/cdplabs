@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "/app/logs/.69698818297854295b7f115997855d911f293dd1-audit.json",
+    "files": [
+        {
+            "date": 1767702200698,
+            "name": "/app/logs/meiliSync-2026-01-06.log",
+            "hash": "e08a0e8d607f656475d10dd67a4574cf3a8b22999ca939bc53288a6441c50b24"
+        },
+        {
+            "date": 1767765670025,
+            "name": "/app/logs/meiliSync-2026-01-07.log",
+            "hash": "bc2e7cb69c47374257804f8a41a64a338c577868fb1234ecaab217a093b288e5"
+        }
+    ],
+    "hashType": "sha256"
+}

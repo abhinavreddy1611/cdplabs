@@ -1,0 +1,59 @@
+{"level":"debug","message":"[mongoMeili] Index convos already exists"}
+{"level":"debug","message":"[mongoMeili] Index messages already exists"}
+{"level":"debug","message":"[mongoMeili] Index convos already exists"}
+{"level":"debug","message":"[mongoMeili] Index messages already exists"}
+{"level":"debug","message":"[mongoMeili] Updated index convos settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index messages settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index convos settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index messages settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Index messages already exists"}
+{"level":"debug","message":"[mongoMeili] Index convos already exists"}
+{"level":"debug","message":"[mongoMeili] Index messages already exists"}
+{"level":"debug","message":"[mongoMeili] Index convos already exists"}
+{"level":"debug","message":"[mongoMeili] Updated index messages settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index convos settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index messages settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index convos settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Index messages already exists"}
+{"level":"debug","message":"[mongoMeili] Index convos already exists"}
+{"level":"debug","message":"[mongoMeili] Index convos already exists"}
+{"level":"debug","message":"[mongoMeili] Index messages already exists"}
+{"level":"debug","message":"[mongoMeili] Updated index messages settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index convos settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index convos settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index messages settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Index convos already exists"}
+{"level":"debug","message":"[mongoMeili] Index messages already exists"}
+{"level":"debug","message":"[mongoMeili] Index convos already exists"}
+{"level":"debug","message":"[mongoMeili] Index messages already exists"}
+{"level":"debug","message":"[mongoMeili] Updated index convos settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index convos settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index messages settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index messages settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Index convos already exists"}
+{"level":"debug","message":"[mongoMeili] Index messages already exists"}
+{"level":"debug","message":"[mongoMeili] Index messages already exists"}
+{"level":"debug","message":"[mongoMeili] Index convos already exists"}
+{"level":"debug","message":"[mongoMeili] Updated index convos settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index messages settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index messages settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index convos settings to make 'user' filterable"}
+{"code":"document_not_found","httpStatus":404,"level":"debug","link":"https://docs.meilisearch.com/errors#document_not_found","message":"[MeiliMongooseModel.findOneAndUpdate] Convo not found in MeiliSearch and will index 08679fb6-f047-4a96-aaaa-9ad05563e3c0 Document `08679fb6-f047-4a96-aaaa-9ad05563e3c0` not found.","name":"MeiliSearchApiError","stack":"MeiliSearchApiError: Document `08679fb6-f047-4a96-aaaa-9ad05563e3c0` not found.\n    at /app/node_modules/meilisearch/dist/bundles/meilisearch.cjs.js:378:19\n    at Generator.next (<anonymous>)\n    at fulfilled (/app/node_modules/meilisearch/dist/bundles/meilisearch.cjs.js:298:58)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)","type":"invalid_request"}
+{"code":"document_not_found","httpStatus":404,"level":"debug","link":"https://docs.meilisearch.com/errors#document_not_found","message":"[MeiliMongooseModel.findOneAndUpdate] Convo not found in MeiliSearch and will index 08679fb6-f047-4a96-aaaa-9ad05563e3c0 Document `08679fb6-f047-4a96-aaaa-9ad05563e3c0` not found.","name":"MeiliSearchApiError","stack":"MeiliSearchApiError: Document `08679fb6-f047-4a96-aaaa-9ad05563e3c0` not found.\n    at /app/node_modules/meilisearch/dist/bundles/meilisearch.cjs.js:378:19\n    at Generator.next (<anonymous>)\n    at fulfilled (/app/node_modules/meilisearch/dist/bundles/meilisearch.cjs.js:298:58)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)","type":"invalid_request"}
+{"level":"debug","message":"[mongoMeili] Index messages already exists"}
+{"level":"debug","message":"[mongoMeili] Index messages already exists"}
+{"level":"debug","message":"[mongoMeili] Index convos already exists"}
+{"level":"debug","message":"[mongoMeili] Index convos already exists"}
+{"level":"debug","message":"[mongoMeili] Updated index messages settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index convos settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index messages settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index convos settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Index messages already exists"}
+{"level":"debug","message":"[mongoMeili] Index convos already exists"}
+{"level":"debug","message":"[mongoMeili] Index convos already exists"}
+{"level":"debug","message":"[mongoMeili] Index messages already exists"}
+{"level":"debug","message":"[mongoMeili] Updated index messages settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index convos settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index convos settings to make 'user' filterable"}
+{"level":"debug","message":"[mongoMeili] Updated index messages settings to make 'user' filterable"}
+{"code":"document_not_found","httpStatus":404,"level":"debug","link":"https://docs.meilisearch.com/errors#document_not_found","message":"[MeiliMongooseModel.findOneAndUpdate] Convo not found in MeiliSearch and will index 316fd6f8-33ad-466e-b44e-eb103de66421 Document `316fd6f8-33ad-466e-b44e-eb103de66421` not found.","name":"MeiliSearchApiError","stack":"MeiliSearchApiError: Document `316fd6f8-33ad-466e-b44e-eb103de66421` not found.\n    at /app/node_modules/meilisearch/dist/bundles/meilisearch.cjs.js:378:19\n    at Generator.next (<anonymous>)\n    at fulfilled (/app/node_modules/meilisearch/dist/bundles/meilisearch.cjs.js:298:58)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)","type":"invalid_request"}
